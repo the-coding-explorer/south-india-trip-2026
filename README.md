@@ -66,7 +66,7 @@ css/styles.css          the full design system (colours, type, app layout, print
 js/itinerary.js         ★ ALL trip content: dates, route, 7 days, videos, reading, tips
 js/photos.js            photo credits + licences (one entry per photo)
 js/app.js               routes between screens and renders everything from the two data files
-assets/icons/           app icons: icon-192.png, icon-512.png, apple-touch-icon.png
+assets/icons/           app icons: icon-192.png, icon-512.png, apple-touch-icon.png (+ source icon.svg)
 assets/hero-*.jpg       the hero photo, bundled locally so the first screen always loads
 assets/photos/*.jpg     local copies of the gallery photos (keyed like js/photos.js)
 assets/videos/*.jpg     thumbnail (poster) for each video, named by YouTube video ID
@@ -162,6 +162,12 @@ screens) and referenced in `index.html` on the `<img id="hero-img">` line and in
 The original is
 [“Panoramic view of sunrise at Kanyakumari”](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_sunrise_at_Kanyakumari.jpg)
 by Wise Droid, CC BY-SA 4.0. To use a different hero, replace the two files or change the paths.
+
+### App icon
+The icon source is `assets/icons/icon.svg` — a marigold sun over two waves on deep teal, kept inside the
+central safe zone so circular or squircle launcher masks never crop it. `icon-512.png`, `icon-192.png` and
+`apple-touch-icon.png` are exports of the same artwork, and the browser-tab favicon is the inline SVG in
+`index.html`. If you redesign it, replace all four (the manifest lists the PNGs).
 
 ---
 

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- South India ’26 app icon. Sun and waves sit inside the central safe zone
+       (about 66% of the canvas), so circular / squircle launcher masks never crop them. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17625a"/>
+      <stop offset="0.52" stop-color="#0d4642"/>
+      <stop offset="1" stop-color="#082f2c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.3" r="0.62">
+      <stop offset="0" stop-color="#f0a03c" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#f0a03c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sun" cx="0.38" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#ffcb78"/>
+      <stop offset="1" stop-color="#ee9834"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <circle cx="320" cy="176" r="60" fill="url(#sun)"/>
+  <path d="M132 290c30-24 60-24 90 0s60 24 90 0 60-24 90 0" fill="none" stroke="#fbf6ea" stroke-width="36" stroke-linecap="round"/>
+  <path d="M182 352c22-16 44-16 66 0s44 16 66 0 44-16 66 0" fill="none" stroke="#f4b45f" stroke-width="26" stroke-linecap="round"/>
+</svg>
