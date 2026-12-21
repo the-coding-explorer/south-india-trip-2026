@@ -1,0 +1,48 @@
+{
+  "name": "South India Family Trip 2026",
+  "short_name": "South India ’26",
+  "description": "Our seven days down South India — Madurai, Rameswaram, Kanyakumari and Poovar: the day-by-day plan, photos, videos and what to know before we go.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fbf6ea",
+  "theme_color": "#0b3c3a",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Day-by-day plan",
+      "short_name": "Plan",
+      "description": "All seven days, hour by hour",
+      "url": "./#plan",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Places in pictures",
+      "short_name": "Places",
+      "description": "Photos of every stop",
+      "url": "./#places",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

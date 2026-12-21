@@ -7,194 +7,387 @@
   <meta name="description" content="Our seven-day family trip down South India — day-by-day plan, drive times, places to see, food to try, photos, videos and history to read before we go.">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#0b3c3a">
+  <meta name="color-scheme" content="light">
+  <!-- Add to Home Screen -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="South India ’26">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230d4a47'/%3E%3Cpath d='M14 62c10-10 20-10 30 0s20 10 30 0 20-10 30 0' fill='none' stroke='%23f0a03c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='68' cy='32' r='9' fill='%23f0a03c'/%3E%3C/svg%3E">
   <!-- Hero photo is bundled locally (assets/) so it always loads fast. -->
-  <link rel="preload" as="image" href="assets/hero-1920.jpg" imagesrcset="assets/hero-1920.jpg 1920w, assets/hero-3840.jpg 3840w" imagesizes="100vw" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/hero-1920.jpg" imagesrcset="assets/hero-1920.jpg 1920w, assets/hero-3840.jpg 3840w" imagesizes="(min-width: 1024px) 900px, 100vw" fetchpriority="high">
   <meta property="og:title" content="South India Family Trip · 23–29 Dec 2026">
   <meta property="og:description" content="Madurai → Rameshwaram → Kanyakumari → Poovar. Seven days, one road south: the plan, the places and what to watch and read before we go.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230d4a47'/%3E%3Cpath d='M14 62c10-10 20-10 30 0s20 10 30 0 20-10 30 0' fill='none' stroke='%23f0a03c' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='68' cy='32' r='9' fill='%23f0a03c'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#plan">Skip to the day-by-day plan</a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header" id="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="South India 2026 — back to top">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 15c2.5-3 5-3 7.5 0s5 3 7.5 0 2.5-3 3-2.5"/><circle cx="16.5" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg>
-        </span>
-        <span class="brand-text">South India <em>’26</em></span>
+  <!-- ───────────── Desktop side rail ───────────── -->
+  <aside class="rail" aria-label="South India ’26 app">
+    <a class="rail-brand" href="#home" aria-label="South India ’26 — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 15c2.5-3 5-3 7.5 0s5 3 7.5 0 2.5-3 3-2.5"/><circle cx="16.5" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg>
+      </span>
+      <span class="brand-text">South India <em>’26</em></span>
+    </a>
+    <p class="rail-tag">Family trip · 23–29 Dec 2026</p>
+
+    <nav class="rail-nav" aria-label="Main">
+      <a class="rail-link" href="#home" data-nav="home">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19v-8.5Z"/><path d="M9.5 20.5v-6h5v6"/></svg>
+        <span>Home</span>
       </a>
-      <nav class="site-nav" aria-label="Sections">
-        <a href="#route">Route</a>
-        <a href="#plan">Day by day</a>
-        <a href="#gallery">Places</a>
-        <a href="#watch">Watch</a>
-        <a href="#reading">Reading</a>
-        <a href="#know">Good to know</a>
-      </nav>
-      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile sections" hidden>
-      <a href="#route"><span>01</span> Route</a>
-      <a href="#plan"><span>02</span> Day by day</a>
-      <a href="#gallery"><span>03</span> Places in pictures</a>
-      <a href="#watch"><span>04</span> Watch before you go</a>
-      <a href="#reading"><span>05</span> History &amp; reading</a>
-      <a href="#know"><span>06</span> Good to know</a>
+      <a class="rail-link" href="#plan" data-nav="plan">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 14h2M14 14h2M8 17h2M14 17h2"/></svg>
+        <span>Plan</span>
+        <span class="rail-badge" aria-hidden="true">7</span>
+      </a>
+      <a class="rail-link" href="#places" data-nav="places">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="18" height="13.5" rx="2.5"/><circle cx="8.5" cy="11.5" r="1.5"/><path d="m21 15.5-4.7-4.7L7 20"/></svg>
+        <span>Places</span>
+        <span class="rail-badge" aria-hidden="true">31</span>
+      </a>
+      <a class="rail-link" href="#watch" data-nav="watch">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.2v7.6l6-3.8-6-3.8Z" fill="currentColor" stroke="none"/></svg>
+        <span>Watch</span>
+        <span class="rail-badge" aria-hidden="true">11</span>
+      </a>
+      <a class="rail-link" href="#info" data-nav="info">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 4.8 7 4.5 4 5.2v13c3-.7 6-.4 8 1.3 2-1.7 5-2 8-1.3v-13c-3-.7-6-.4-8 1.3Z"/><path d="M12 6.5v13"/></svg>
+        <span>Info</span>
+      </a>
     </nav>
+
+    <div class="rail-foot">
+      <div class="rail-cd">
+        <span class="rail-cd-label">Trip countdown</span>
+        <div class="rail-cd-row">
+          <span class="rail-cd-num js-cd-num">–</span>
+          <span class="rail-cd-text js-cd-text">loading…</span>
+        </div>
+      </div>
+      <p class="rail-note">Researched 21 Dec 2026<br>Re-check timings on the day.</p>
+    </div>
+  </aside>
+
+  <!-- ───────────── Top app bar ───────────── -->
+  <header class="appbar" id="appbar">
+    <div class="appbar-inner">
+      <div class="appbar-left">
+        <a class="appbar-back" id="appbar-back" href="#plan" aria-label="Back to the plan" hidden>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg>
+        </a>
+        <a class="appbar-brand" id="appbar-brand" href="#home" aria-label="South India ’26 — home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 15c2.5-3 5-3 7.5 0s5 3 7.5 0 2.5-3 3-2.5"/><circle cx="16.5" cy="7" r="2.5" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <span class="brand-text">South India <em>’26</em></span>
+        </a>
+        <span class="appbar-title" id="appbar-title" hidden></span>
+      </div>
+      <div class="appbar-right">
+        <span class="appbar-chip" id="appbar-chip">23–29 Dec 2026</span>
+        <button type="button" class="install-btn" data-install aria-label="Add this guide to your home screen">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M12 7v7m0 0-3-3m3 3 3-3M10.5 17.5h3"/></svg>
+          <span>Install</span>
+        </button>
+      </div>
+    </div>
   </header>
 
-  <main id="top">
-    <!-- ───────────── HERO ───────────── -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-media" aria-hidden="true">
-        <img class="hero-img" id="hero-img" src="assets/hero-1920.jpg" srcset="assets/hero-1920.jpg 1920w, assets/hero-3840.jpg 3840w" sizes="100vw" alt="Sunrise over the sea at Kanyakumari" fetchpriority="high" decoding="async">
-      </div>
-      <div class="hero-scrim" aria-hidden="true"></div>
-
-      <div class="wrap hero-inner">
-        <p class="hero-eyebrow"><span class="rule" aria-hidden="true"></span> A family journey south · 23–29 December 2026</p>
-        <h1 class="hero-title" id="hero-title">Madurai to the <em>sea’s&nbsp;end</em></h1>
-        <p class="hero-lead" id="hero-lead"></p>
-
-        <ul class="hero-route" id="hero-route" aria-label="Route"></ul>
-
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#plan">See the day-by-day plan <span aria-hidden="true">↓</span></a>
-          <a class="btn btn-ghost" href="#gallery">Places in pictures</a>
+  <main class="main" id="main" tabindex="-1">
+    <p class="print-only">South India Family Trip · 23–29 Dec 2026 · Madurai → Rameswaram → Kanyakumari → Poovar</p>
+    <!-- ───────────── HOME ───────────── -->
+    <section class="screen screen-home" id="screen-home" data-screen="home" aria-labelledby="home-title" hidden>
+      <div class="pane">
+        <div class="home-hero">
+          <div class="home-hero-media" aria-hidden="true">
+            <img class="hero-img" id="hero-img" src="assets/hero-1920.jpg" srcset="assets/hero-1920.jpg 1920w, assets/hero-3840.jpg 3840w" sizes="(min-width: 1024px) 900px, 100vw" alt="Sunrise over the sea at Kanyakumari" fetchpriority="high" decoding="async">
+          </div>
+          <div class="hero-scrim" aria-hidden="true"></div>
+          <div class="home-hero-copy">
+            <p class="hero-eyebrow"><span class="rule" aria-hidden="true"></span> A family journey south · 23–29 Dec 2026</p>
+            <h1 class="hero-title" id="home-title" tabindex="-1">Madurai to the <em>sea’s&nbsp;end</em></h1>
+            <p class="hero-lead" id="hero-lead"></p>
+            <ul class="hero-route" id="hero-route" aria-label="Route"></ul>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#plan">Open the day-by-day plan <span aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost" href="#places">Places in pictures</a>
+            </div>
+          </div>
         </div>
-      </div>
 
-      <div class="wrap hero-foot">
-        <div class="countdown" id="countdown" aria-live="polite">
-          <span class="countdown-num" id="countdown-num">–</span>
-          <span class="countdown-text" id="countdown-text">loading the countdown…</span>
+        <div class="countdown-float" aria-live="polite">
+          <span class="countdown-num js-cd-num">–</span>
+          <span class="countdown-text js-cd-text">loading the countdown…</span>
         </div>
-        <a class="hero-cue" href="#route" aria-label="Scroll to the route"><span class="hero-cue-line" aria-hidden="true"></span>Scroll</a>
+
+        <ul class="stats" aria-label="Trip at a glance">
+          <li class="stat"><strong>7</strong><span>days</span></li>
+          <li class="stat"><strong>4</strong><span>bases</span></li>
+          <li class="stat"><strong>6</strong><span>nights</span></li>
+          <li class="stat"><strong>4</strong><span>drives</span></li>
+        </ul>
+
+        <section class="block" aria-labelledby="home-stops-title">
+          <div class="block-head">
+            <div>
+              <p class="overline">The route</p>
+              <h2 id="home-stops-title">Four bases, <em>one road south</em></h2>
+            </div>
+            <a class="text-link" href="#plan">See the day-by-day plan <span aria-hidden="true">→</span></a>
+          </div>
+          <ul class="stops-rail" id="stops-rail"></ul>
+        </section>
+
+        <section class="block" aria-labelledby="home-drives-title">
+          <div class="block-head">
+            <div>
+              <p class="overline">Getting around</p>
+              <h2 id="home-drives-title">The drives <em>between</em></h2>
+            </div>
+          </div>
+          <p class="block-note">Three drives link the four bases — plus a 1-hour transfer to Trivandrum airport on the last morning. Distances and times follow the day-wise itinerary; holiday traffic can add to both.</p>
+          <ol class="legs" id="legs"></ol>
+        </section>
+
+        <section class="block" aria-labelledby="home-more-title">
+          <div class="block-head">
+            <div>
+              <p class="overline">Before you go</p>
+              <h2 id="home-more-title">A little <em>prep</em>, then pack</h2>
+            </div>
+          </div>
+          <div class="quick-grid">
+            <a class="quick-card" href="#watch">
+              <span class="quick-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M10.2 8.4v7.2l5.8-3.6-5.8-3.6Z" fill="currentColor" stroke="none"/></svg>
+              </span>
+              <span class="quick-body"><strong>Watch before you go</strong><span>11 short films &amp; guides in English and Hindi</span></span>
+              <span class="quick-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="quick-card" href="#reading">
+              <span class="quick-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 4.8 7 4.5 4 5.2v13c3-.7 6-.4 8 1.3 2-1.7 5-2 8-1.3v-13c-3-.7-6-.4-8 1.3Z"/><path d="M12 6.5v13"/></svg>
+              </span>
+              <span class="quick-body"><strong>Stories behind the stones</strong><span>Quick history plus Wikipedia, tourism &amp; reading links</span></span>
+              <span class="quick-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="quick-card" href="#know">
+              <span class="quick-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 19 6v5.4c0 4.2-2.8 7.6-7 9.1-4.2-1.5-7-4.9-7-9.1V6l7-2.5Z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg>
+              </span>
+              <span class="quick-body"><strong>Good to know</strong><span>Dress codes, ferry, Monday closures, sea safety &amp; more</span></span>
+              <span class="quick-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </section>
+
+        <div class="install-card" data-install-card>
+          <span class="install-card-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M12 7v7m0 0-3-3m3 3 3-3M10.5 17.5h3"/></svg>
+          </span>
+          <div class="install-card-body">
+            <strong>Take the trip with you</strong>
+            <span>Add the guide to your home screen — it opens full-screen with one tap, like an app.</span>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" data-install>Add to home screen</button>
+        </div>
       </div>
     </section>
 
-    <!-- ───────────── ROUTE ───────────── -->
-    <section class="section section-cream" id="route" aria-labelledby="route-title">
-      <div class="wrap">
-        <header class="section-head" data-reveal>
-          <p class="kicker">The shape of the trip</p>
-          <h2 id="route-title">One road south, <em>four chapters</em></h2>
-          <p class="lead">From Madurai’s temple towers and the world’s longest temple corridor to the very tip of the mainland and Kerala’s quiet backwaters — four bases, seven days, one road that keeps heading south.</p>
+    <!-- ───────────── PLAN (list) ───────────── -->
+    <section class="screen screen-plan" id="screen-plan" data-screen="plan" aria-labelledby="plan-title" hidden>
+      <div class="pane">
+        <header class="screen-head">
+          <p class="overline">The plan</p>
+          <h1 class="screen-title" id="plan-title" tabindex="-1">Seven days, <em>hour by hour</em></h1>
+          <p class="screen-lead">The official day-wise plan, with drive times, opening hours and food stops filled in from research. Tap any day to open its own screen. Anything marked <span class="tag tag-optional">✦ If time</span> is a bonus, not a must.</p>
         </header>
-        <ol class="route-list" id="route-list"></ol>
-      </div>
-    </section>
-
-    <!-- ───────────── DAY BY DAY ───────────── -->
-    <section class="section section-paper" id="plan" aria-labelledby="plan-title">
-      <div class="wrap">
-        <header class="section-head" data-reveal>
-          <p class="kicker">The plan</p>
-          <h2 id="plan-title">Day by day, <em>hour by hour</em></h2>
-          <p class="lead">The official day-wise plan, with drive times, opening hours and food stops filled in from research. Anything marked <span class="tag tag-optional">✦ If time</span> is a bonus, not a must.</p>
-        </header>
-      </div>
-
-      <div class="tabs-sticky" id="tabs-sticky">
-        <div class="wrap">
-          <nav class="day-tabs" id="day-tabs" aria-label="Jump to a day"></nav>
-        </div>
-      </div>
-
-      <div class="wrap">
-        <div class="day-panels" id="day-panels"></div>
+        <ol class="day-list" id="day-list"></ol>
         <p class="plan-note" id="plan-note"></p>
       </div>
     </section>
 
-    <!-- ───────────── GALLERY ───────────── -->
-    <section class="section section-deep" id="gallery" aria-labelledby="gallery-title">
-      <div class="wrap">
-        <header class="section-head section-head-light" data-reveal>
-          <p class="kicker">Places in pictures</p>
-          <h2 id="gallery-title">A look at where <em>we’re going</em></h2>
-          <p class="lead">Real photographs of each stop, saved from Wikimedia Commons with the photographer’s credit and licence. Tap any photo to enlarge.</p>
+    <!-- 7 day-detail screens are rendered here by app.js -->
+    <div id="day-screens"></div>
+
+    <!-- ───────────── PLACES ───────────── -->
+    <section class="screen screen-places" id="screen-places" data-screen="places" aria-labelledby="places-title" hidden>
+      <div class="pane">
+        <header class="screen-head screen-head-light">
+          <p class="overline">Places in pictures</p>
+          <h1 class="screen-title" id="places-title" tabindex="-1">A look at where <em>we’re going</em></h1>
+          <p class="screen-lead">Real photographs of each stop, saved from Wikimedia Commons with the photographer’s credit and licence. Tap any photo to enlarge.</p>
         </header>
-        <div class="filter-row" id="gallery-filters" role="group" aria-label="Filter photos by place"></div>
+      </div>
+      <div class="filter-sticky filter-sticky-dark">
+        <div class="pane">
+          <div class="chip-row on-dark" id="gallery-filters" role="group" aria-label="Filter photos by place"></div>
+          <p class="filter-status" id="gallery-count" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="pane">
         <div class="gallery-grid" id="gallery-grid"></div>
         <p class="gallery-credit">Photos are the property of their photographers, used under the licences shown in each caption. Tap a photo for full credit.</p>
       </div>
     </section>
 
     <!-- ───────────── WATCH ───────────── -->
-    <section class="section section-cream" id="watch" aria-labelledby="watch-title">
-      <div class="wrap">
-        <header class="section-head" data-reveal>
-          <p class="kicker">Watch before you go</p>
-          <h2 id="watch-title">History &amp; guides, <em>in video</em></h2>
-          <p class="lead">Short documentaries, temple histories and travel guides for each stop — in English and Hindi. Videos load only when you tap play, so the page stays light.</p>
+    <section class="screen screen-watch" id="screen-watch" data-screen="watch" aria-labelledby="watch-title" hidden>
+      <div class="pane">
+        <header class="screen-head">
+          <p class="overline">Watch before you go</p>
+          <h1 class="screen-title" id="watch-title" tabindex="-1">History &amp; guides, <em>in video</em></h1>
+          <p class="screen-lead">Short documentaries, temple histories and travel guides for each stop — in English and Hindi. Videos load only when you tap play, so the page stays light.</p>
         </header>
+      </div>
+      <div class="filter-sticky filter-sticky-light">
+        <div class="pane">
+          <div class="chip-row" id="video-filters" role="group" aria-label="Filter videos by type"></div>
+          <p class="filter-status filter-status-dark" id="video-count" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="pane">
         <div class="video-grid" id="video-grid"></div>
-        <p class="small-note">Videos are embedded from YouTube. Tap “Watch on YouTube” in any player for the full description and channel.</p>
+        <p class="small-note">Videos are embedded from YouTube. Tap “Watch on YouTube” in any player for the full description and channel. Clips marked Padmanabhapuram, Kovalam or Dhanushkodi are side trips or “not on this plan” — check the day-by-day plan for what we’re actually doing.</p>
       </div>
     </section>
 
-    <!-- ───────────── READING ───────────── -->
-    <section class="section section-paper" id="reading" aria-labelledby="reading-title">
-      <div class="wrap">
-        <header class="section-head" data-reveal>
-          <p class="kicker">Read a little deeper</p>
-          <h2 id="reading-title">History, legends &amp; <em>further reading</em></h2>
-          <p class="lead">The stories behind the stones — quick background on each place, plus links to official tourism pages and travel writing worth the read.</p>
+    <!-- ───────────── INFO (Reading + Good to know) ───────────── -->
+    <section class="screen screen-info" id="screen-info" data-screen="info" aria-labelledby="info-title" hidden>
+      <div class="pane">
+        <header class="screen-head">
+          <p class="overline">Travel notes</p>
+          <h1 class="screen-title" id="info-title" tabindex="-1">Stories to read, <em>things to know</em></h1>
+          <p class="screen-lead">The history behind each stop, and the small practical habits that make a family week run smoothly.</p>
         </header>
-        <div class="reading-grid" id="reading-grid"></div>
       </div>
-    </section>
+      <div class="filter-sticky filter-sticky-light">
+        <div class="pane">
+          <div class="segmented" role="tablist" aria-label="Travel notes">
+            <button type="button" class="seg-btn" id="seg-reading" role="tab" aria-selected="true" aria-controls="panel-reading" data-seg="reading">Reading</button>
+            <button type="button" class="seg-btn" id="seg-know" role="tab" aria-selected="false" aria-controls="panel-know" data-seg="know" tabindex="-1">Good to know</button>
+          </div>
+        </div>
+      </div>
+      <div class="pane">
+        <div class="seg-panel" id="panel-reading" role="tabpanel" aria-labelledby="seg-reading">
+          <p class="panel-lead">The stories behind the stones — quick background on each place, plus links to official tourism pages and travel writing worth the read.</p>
+          <div class="reading-grid" id="reading-grid"></div>
+        </div>
+        <div class="seg-panel" id="panel-know" role="tabpanel" aria-labelledby="seg-know" hidden>
+          <p class="panel-lead">Dress codes, timings that need confirming, safety on the water and a few practical habits for travelling as a family in peak season.</p>
+          <div class="know-grid" id="know-grid"></div>
+          <div class="verify-card">
+            <h3>Before you trust a timing <span aria-hidden="true">⏱</span></h3>
+            <p>Opening hours, ticket prices and ferry timings change — especially in the last week of December, our busiest season. Everything here was researched on <strong>21 December 2026</strong> from public sources. Re-check on the day with your hotel desk or the official site, and carry a little extra cash for tickets.</p>
+          </div>
+        </div>
 
-    <!-- ───────────── GOOD TO KNOW ───────────── -->
-    <section class="section section-sand" id="know" aria-labelledby="know-title">
-      <div class="wrap">
-        <header class="section-head" data-reveal>
-          <p class="kicker">Good to know</p>
-          <h2 id="know-title">Small things that make <em>a big difference</em></h2>
-          <p class="lead">Dress codes, timings that need confirming, safety on the water and a few practical habits for travelling as a family in peak season.</p>
-        </header>
-        <div class="know-grid" id="know-grid"></div>
-        <div class="verify-card" data-reveal>
-          <h3>Before you trust a timing <span aria-hidden="true">⏱</span></h3>
-          <p>Opening hours, ticket prices and ferry timings change — especially in the last week of December, our busiest season. Everything here was researched on <strong>21 December 2026</strong> from public sources. Re-check on the day with your hotel desk or the official site, and carry a little extra cash for tickets.</p>
+        <div class="about-card" id="about">
+          <div class="about-grid">
+            <div>
+              <p class="footer-brand">South India <em>’26</em></p>
+              <p class="about-text">Madurai · Rameswaram · Kanyakumari · Poovar<br>23–29 December 2026</p>
+              <p class="about-text">A family trip guide, made for the seven of us — and for anyone we share the link with.</p>
+            </div>
+            <div>
+              <p class="footer-heading">Credits</p>
+              <p class="about-text">Photos: Wikimedia Commons contributors, used under the licences shown in each caption. Videos: embedded from YouTube, © their channels. Maps: Google Maps links.</p>
+            </div>
+            <div>
+              <p class="footer-heading">Sources</p>
+              <p class="about-text">Day-wise plan from the travel itinerary · Wikipedia · Wikivoyage · Tamil Nadu Tourism · Incredible India · Kerala Tourism · Wikimedia Commons. Researched 21 Dec 2026 — verify timings on the day.</p>
+            </div>
+          </div>
+          <div class="about-bottom">
+            <span>Made for the family · updated 21 Dec 2026</span>
+            <a href="#home">Back to home ↑</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-grid">
-      <div>
-        <p class="footer-brand">South India <em>’26</em></p>
-        <p class="footer-text">Madurai · Rameswaram · Kanyakumari · Poovar<br>23–29 December 2026</p>
-      </div>
-      <div>
-        <p class="footer-heading">Credits</p>
-        <p class="footer-text">Photos: Wikimedia Commons contributors, used under the licences shown in each caption. Videos: embedded from YouTube, © their channels. Maps: Google Maps links.</p>
-      </div>
-      <div>
-        <p class="footer-heading">Sources</p>
-        <p class="footer-text">Day-wise plan from the travel itinerary · Wikipedia · Wikivoyage · Tamil Nadu Tourism · Incredible India · Kerala Tourism · Wikimedia Commons. Researched 21 Dec 2026 — verify timings on the day.</p>
-      </div>
-    </div>
-    <div class="wrap footer-bottom">
-      <span>Made for the family · updated 21 Dec 2026</span>
-      <a href="#top">Back to top ↑</a>
-    </div>
-  </footer>
+  <!-- ───────────── Mobile / tablet tab bar ───────────── -->
+  <nav class="tabbar" aria-label="Main">
+    <a class="tab" href="#home" data-nav="home">
+      <span class="tab-ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19v-8.5Z"/><path d="M9.5 20.5v-6h5v6"/></svg>
+      </span>
+      <span class="tab-label">Home</span>
+    </a>
+    <a class="tab" href="#plan" data-nav="plan">
+      <span class="tab-ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 14h2M14 14h2M8 17h2M14 17h2"/></svg>
+      </span>
+      <span class="tab-label">Plan</span>
+    </a>
+    <a class="tab" href="#places" data-nav="places">
+      <span class="tab-ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6.5" width="18" height="13.5" rx="2.5"/><circle cx="8.5" cy="11.5" r="1.5"/><path d="m21 15.5-4.7-4.7L7 20"/></svg>
+      </span>
+      <span class="tab-label">Places</span>
+    </a>
+    <a class="tab" href="#watch" data-nav="watch">
+      <span class="tab-ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.2v7.6l6-3.8-6-3.8Z" fill="currentColor" stroke="none"/></svg>
+      </span>
+      <span class="tab-label">Watch</span>
+    </a>
+    <a class="tab" href="#info" data-nav="info">
+      <span class="tab-ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 4.8 7 4.5 4 5.2v13c3-.7 6-.4 8 1.3 2-1.7 5-2 8-1.3v-13c-3-.7-6-.4-8 1.3Z"/><path d="M12 6.5v13"/></svg>
+      </span>
+      <span class="tab-label">Info</span>
+    </a>
+  </nav>
 
-  <!-- Lightbox -->
+  <!-- ───────────── Add to Home Screen sheet ───────────── -->
+  <div class="sheet" id="install-sheet" role="dialog" aria-modal="true" aria-labelledby="install-title" hidden>
+    <div class="sheet-backdrop" data-sheet-close></div>
+    <div class="sheet-panel" role="document">
+      <span class="sheet-grab" aria-hidden="true"></span>
+      <button type="button" class="sheet-close" data-sheet-close aria-label="Close install instructions">✕</button>
+      <div class="sheet-head">
+        <span class="sheet-ico" aria-hidden="true"><img src="assets/icons/icon-192.png" alt="" width="56" height="56"></span>
+        <div>
+          <p class="overline">South India ’26</p>
+          <h2 id="install-title">Take the trip with you</h2>
+        </div>
+      </div>
+      <p class="sheet-lead">Add this guide to your phone’s home screen. It then opens full-screen without browser bars — one tap, like an app. No app store, no download fee.</p>
+      <button type="button" class="btn btn-primary sheet-native" id="install-native" hidden>Install on this device</button>
+      <ul class="install-steps">
+        <li>
+          <span class="install-os">iPhone &amp; iPad · Safari</span>
+          <span>Tap <strong>Share</strong> (the square with an up arrow) → scroll down → <strong>Add to Home Screen</strong> → <strong>Add</strong>.</span>
+        </li>
+        <li>
+          <span class="install-os">Android · Chrome</span>
+          <span>Tap the <strong>⋮</strong> menu (top right) → <strong>Install app</strong> or <strong>Add to Home screen</strong> → <strong>Install</strong>.</span>
+        </li>
+        <li>
+          <span class="install-os">Computer · Chrome or Edge</span>
+          <span>Click the install icon (a small screen with a down arrow) in the address bar, or open the browser menu → <strong>Install page as app</strong>.</span>
+        </li>
+      </ul>
+      <p class="sheet-foot">Already added? Open it from your home screen — the browser bars disappear. The plan and photos are saved with the site; videos need internet, as always.</p>
+    </div>
+  </div>
+
+  <!-- ───────────── Lightbox ───────────── -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
     <div class="lightbox-backdrop" data-close></div>
+    <span class="lightbox-count" id="lightbox-count" aria-hidden="true"></span>
     <figure class="lightbox-figure">
       <img class="lightbox-img" id="lightbox-img" alt="">
       <figcaption class="lightbox-cap">
@@ -203,13 +396,13 @@
         <a class="lightbox-link" id="lightbox-link" href="#" target="_blank" rel="noopener">View on Wikimedia Commons ↗</a>
       </figcaption>
     </figure>
-    <button class="lightbox-btn lightbox-close" data-close aria-label="Close photo viewer">✕</button>
-    <button class="lightbox-btn lightbox-prev" id="lightbox-prev" aria-label="Previous photo">‹</button>
-    <button class="lightbox-btn lightbox-next" id="lightbox-next" aria-label="Next photo">›</button>
+    <button type="button" class="lightbox-btn lightbox-close" data-close aria-label="Close photo viewer">✕</button>
+    <button type="button" class="lightbox-btn lightbox-prev" id="lightbox-prev" aria-label="Previous photo">‹</button>
+    <button type="button" class="lightbox-btn lightbox-next" id="lightbox-next" aria-label="Next photo">›</button>
   </div>
 
   <noscript>
-    <div class="noscript-note">This trip page needs JavaScript to show the itinerary, gallery and videos. Please enable JavaScript and reload.</div>
+    <div class="noscript-note">This trip guide needs JavaScript to show the itinerary, gallery and videos. Please enable JavaScript and reload.</div>
   </noscript>
 
   <script src="js/photos.js"></script>

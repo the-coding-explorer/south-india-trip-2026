@@ -1,12 +1,13 @@
 # South India Family Trip · 23–29 December 2026
 
-A single-page, mobile-first trip site for our seven days down South India:
+A mobile-first, app-style trip guide for our seven days down South India:
 
 **Madurai → Rameswaram → Kanyakumari → Poovar / Thiruvananthapuram** — with Padmanabhapuram / Suchindram kept as an optional Day 5 detour
 
 It is plain static HTML, CSS and JavaScript — no framework, no build step, no backend.
-Everything you see on the page is rendered from a handful of files, so updating the plan
-is just editing text.
+Everything you see is rendered from a handful of files, so updating the plan is just editing text.
+On phones and tablets it behaves like an app (bottom tab bar, separate screens, Add to Home Screen);
+on a laptop it gets a side rail. Each screen has its own link, e.g. `…/#day-5` or `…/#places`.
 
 ---
 
@@ -20,41 +21,60 @@ python -m http.server 8765
 # then open http://localhost:8765/
 ```
 
-> **Using the preview inside OpenCode?** That preview shows the page safely but blocks
+> **Using the preview inside OpenCode?** That preview shows the site safely but blocks
 > external hosts, so Google Fonts fall back to system fonts and YouTube *playback* is
 > blocked (every photo and video poster is bundled locally, so those still show, and the
 > "Watch on YouTube" links still work). To watch videos in place, serve the folder on
 > `localhost` as shown above, open it in Chrome, or simply deploy it — the live site has
 > no such limit.
 
-What's on the page:
+### Screens and links
 
-| Section | What it shows |
-| --- | --- |
-| Hero | Full-screen sunrise photo, trip title, live countdown to 23 Dec 2026 (IST) |
-| Route | The four stops, nights in each, the drive between them (distance + time) |
-| Day by day | All 7 days stacked in order, with a sticky Day 1–7 jump bar that follows you as you scroll (or as you swipe the bar), hour-by-hour timelines, hotel / food / tip cards and prev–next buttons. Deep links work: `…/#day-5` |
-| Places in pictures | 31 credited photos, filterable by place, with a lightbox (arrow keys, Esc, swipe) |
-| Watch before you go | 11 click-to-play YouTube videos (nothing loads from YouTube until you press play) |
-| History & reading | Background paragraphs + Wikipedia, Wikivoyage and official tourism links, plus a slot for your own blog links |
-| Good to know | Dress codes, ferry, sunrise/sunset, closures, safety, food, money, emergency numbers |
-| Print | Printing hides navigation and shows the whole plan cleanly |
+| Tab / screen | Link | What it shows |
+| --- | --- | --- |
+| **Home** | `#home` | Sunrise hero, live countdown to 23 Dec 2026 (IST), the four stops as swipeable cards, drive legs and quick links |
+| **Plan** | `#plan` | All 7 days as tappable cards; each opens its own day screen: `#day-1` … `#day-7` |
+| **Day** | `#day-1` … `#day-7` | Day header, Day 1–7 jump pills, hour-by-hour timeline, where we stay (except Day 7), what to eat, today's tip, prev–next |
+| **Places** | `#places` | 31 credited photos, filterable by place (sticky filter bar), lightbox with arrow keys, Esc and swipe |
+| **Watch** | `#watch` | 11 click-to-play YouTube videos in 5 categories (nothing loads from YouTube until you press play) |
+| **Info** | `#info` | Two tabs: **Reading** (`#reading`, 6 places with Wikipedia / Wikivoyage / tourism links and a slot for your own blog links) and **Good to know** (`#know`, 10 practical cards + verify note) |
+| **Print** | — | Printing hides the app chrome and prints all 7 days, one after another |
+
+Old links still work: `#gallery` / `#photos` open Places, `#videos` opens Watch and `#good-to-know` opens Good to know.
+
+### Add to Home Screen
+
+Open the site (any `https://` link such as GitHub Pages, or `http://localhost:…` on a computer — browsers
+don't offer it on plain `file://`), then either tap **Install** in the top bar or use the browser menu:
+
+- **iPhone / iPad (Safari):** Share (square with up arrow) → scroll down → **Add to Home Screen** → **Add**
+- **Android (Chrome):** ⋮ menu → **Install app** (or **Add to Home Screen** → **Install**)
+- **Computer (Chrome / Edge):** the install icon in the address bar, or menu → **Install page as app**
+
+It then opens full-screen like an app, with its own icon. The app's files (icons, code, local copies of the
+photos) are cached by the browser, but there is deliberately **no service worker**, so nothing is guaranteed
+offline — the page itself and the YouTube videos need a connection.
 
 ---
 
 ## 2. Files
 
 ```
-index.html            page shell: header, hero, section headings, lightbox
-css/styles.css        the full design system (colours, type, layout, print)
-js/itinerary.js       ★ ALL trip content: dates, route, 7 days, videos, reading, tips
-js/photos.js          photo credits + licences (one entry per photo)
-js/app.js             renders the page from the two data files (you rarely touch this)
-assets/hero-*.jpg     the hero photo, bundled locally so the first screen always loads
-assets/photos/*.jpg   local copies of the gallery photos (keyed like js/photos.js)
-assets/videos/*.jpg   thumbnail (poster) for each video, named by YouTube video ID
-robots.txt            tells search engines not to index the page
+index.html              app shell: side rail, top bar, screen containers, lightbox, install sheet
+manifest.webmanifest    app name, colours, icons and shortcuts for Add to Home Screen (all paths relative)
+css/styles.css          the full design system (colours, type, app layout, print)
+js/itinerary.js         ★ ALL trip content: dates, route, 7 days, videos, reading, tips
+js/photos.js            photo credits + licences (one entry per photo)
+js/app.js               routes between screens and renders everything from the two data files
+assets/icons/           app icons: icon-192.png, icon-512.png, apple-touch-icon.png
+assets/hero-*.jpg       the hero photo, bundled locally so the first screen always loads
+assets/photos/*.jpg     local copies of the gallery photos (keyed like js/photos.js)
+assets/videos/*.jpg     thumbnail (poster) for each video, named by YouTube video ID
+robots.txt              tells search engines not to index the site
 ```
+
+All links in the site and manifest are relative, so it works the same from `file://`, from
+`http://localhost:8765/` and from a GitHub Pages subpath like `/south-india-trip-2026/`.
 
 `WhatsApp Image*.jpeg` in this folder are the original WhatsApp screenshots the plan was typed
 from — the first four (the earlier draft) and the day-wise itinerary shared on 21 Dec 2026.
@@ -74,8 +94,8 @@ meta: {
   endISO:   "2026-12-30T00:00:00+05:30",  // when "during the trip" switches to "completed"
 }
 ```
-During the trip the hero shows `Day N of 7` automatically. After 30 Dec it shows a short
-"trip complete" message.
+During the trip the countdown card shows `Day N of 7` and where we are that day. After 30 Dec it
+shows a short "trip complete" message with a link to the plan.
 
 ### A day's plan
 Each entry in `days: [ … ]` has:
