@@ -1,0 +1,4 @@
+# Private family trip page — ask search engines not to index it.
+# (The page also carries <meta name="robots" content="noindex, nofollow">.)
+User-agent: *
+Disallow: /
